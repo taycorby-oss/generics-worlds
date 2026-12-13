@@ -1,0 +1,1 @@
+Upload the images folder to the repository root. Add screenshots to the relevant season folder. In admin.html use paths such as images/season1/spawn.jpg. Replace thumbnail paths with your actual screenshot paths. All included SVGs are placeholders.
